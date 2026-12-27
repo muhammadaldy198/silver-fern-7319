@@ -3,9 +3,9 @@
 import os
 
 LINE = (
-    "Cosmologist Rosa logged 214 drips in the expansion log at "
-    "8:03, so on the institute puddle I flipped and let the "
-    "downpour take the cosmos."
+    "Mathematician Ana logged 214 drips in the proof log at 8:03, "
+    "so on the lecture-hall puddle I flipped and let the downpour "
+    "take forever."
 )
 
 
@@ -14,8 +14,8 @@ def main():
     assert 1 <= len(line) <= 200
     assert "\n" not in line
     assert line == line.strip()
-    assert "Rosa" in line and "8:03" in line and "214 drips" in line
-    assert line.count(".") == 1 and line.endswith("take the cosmos.")
+    assert "Ana" in line and "8:03" in line and "214 drips" in line
+    assert line.count(".") == 1 and line.endswith("take forever.")
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
     os.makedirs(out_dir, exist_ok=True)
     with open(os.path.join(out_dir, "entry.txt"), "w", encoding="utf-8") as f:
