@@ -3,9 +3,9 @@
 import os
 
 LINE = (
-    "Fairy Vale logged 214 drips in the glade log at 8:03, so "
-    "on the mushroom puddle I flipped and let the downpour "
-    "dust me."
+    "Troll Ana logged 214 drips in the bridge log at 8:03, so "
+    "on the river puddle I flipped and let the downpour toll "
+    "me."
 )
 
 
@@ -14,8 +14,8 @@ def main():
     assert 1 <= len(line) <= 200
     assert "\n" not in line
     assert line == line.strip()
-    assert "Vale" in line and "8:03" in line and "214 drips" in line
-    assert line.count(".") == 1 and line.endswith("dust me.")
+    assert "Ana" in line and "8:03" in line and "214 drips" in line
+    assert line.count(".") == 1 and line.endswith("toll me.")
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
     os.makedirs(out_dir, exist_ok=True)
     with open(os.path.join(out_dir, "entry.txt"), "w", encoding="utf-8") as f:
