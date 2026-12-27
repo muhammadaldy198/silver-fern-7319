@@ -3,9 +3,8 @@
 import os
 
 LINE = (
-    "Priest Ana logged 214 drips in the parish log at 8:03, so "
-    "on the churchyard puddle I flipped and let the downpour "
-    "bless me."
+    "King Rosa logged 214 drips in the royal log at 8:03, so on "
+    "the palace puddle I flipped and let the downpour crown me."
 )
 
 
@@ -14,8 +13,8 @@ def main():
     assert 1 <= len(line) <= 200
     assert "\n" not in line
     assert line == line.strip()
-    assert "Ana" in line and "8:03" in line and "214 drips" in line
-    assert line.count(".") == 1 and line.endswith("bless me.")
+    assert "Rosa" in line and "8:03" in line and "214 drips" in line
+    assert line.count(".") == 1 and line.endswith("crown me.")
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
     os.makedirs(out_dir, exist_ok=True)
     with open(os.path.join(out_dir, "entry.txt"), "w", encoding="utf-8") as f:
