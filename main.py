@@ -3,8 +3,9 @@
 import os
 
 LINE = (
-    "Driver Rosa logged 214 drips in the route log at 8:03, so "
-    "on the depot puddle I flipped and let the downpour park me."
+    "Teacher Vale logged 214 drips in the class log at 8:03, so "
+    "on the playground puddle I flipped and let the downpour "
+    "grade me."
 )
 
 
@@ -13,8 +14,8 @@ def main():
     assert 1 <= len(line) <= 200
     assert "\n" not in line
     assert line == line.strip()
-    assert "Rosa" in line and "8:03" in line and "214 drips" in line
-    assert line.count(".") == 1 and line.endswith("park me.")
+    assert "Vale" in line and "8:03" in line and "214 drips" in line
+    assert line.count(".") == 1 and line.endswith("grade me.")
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
     os.makedirs(out_dir, exist_ok=True)
     with open(os.path.join(out_dir, "entry.txt"), "w", encoding="utf-8") as f:
