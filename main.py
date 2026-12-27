@@ -3,9 +3,9 @@
 import os
 
 LINE = (
-    "Architect Ana logged 214 drips in the blueprint log at "
-    "8:03, so on the site puddle I flipped and let the downpour "
-    "build me."
+    "Gardener Vale logged 214 drips in the planting log at 8:03, "
+    "so on the greenhouse puddle I flipped and let the downpour "
+    "grow me."
 )
 
 
@@ -14,8 +14,8 @@ def main():
     assert 1 <= len(line) <= 200
     assert "\n" not in line
     assert line == line.strip()
-    assert "Ana" in line and "8:03" in line and "214 drips" in line
-    assert line.count(".") == 1 and line.endswith("build me.")
+    assert "Vale" in line and "8:03" in line and "214 drips" in line
+    assert line.count(".") == 1 and line.endswith("grow me.")
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
     os.makedirs(out_dir, exist_ok=True)
     with open(os.path.join(out_dir, "entry.txt"), "w", encoding="utf-8") as f:
