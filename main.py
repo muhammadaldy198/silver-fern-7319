@@ -3,8 +3,8 @@
 import os
 
 LINE = (
-    "Wizard Vale logged 214 drips in the spell log at 8:03, so "
-    "on the tower puddle I flipped and let the downpour enchant "
+    "Knight Ana logged 214 drips in the armoury log at 8:03, so "
+    "on the castle puddle I flipped and let the downpour joust "
     "me."
 )
 
@@ -14,8 +14,8 @@ def main():
     assert 1 <= len(line) <= 200
     assert "\n" not in line
     assert line == line.strip()
-    assert "Vale" in line and "8:03" in line and "214 drips" in line
-    assert line.count(".") == 1 and line.endswith("enchant me.")
+    assert "Ana" in line and "8:03" in line and "214 drips" in line
+    assert line.count(".") == 1 and line.endswith("joust me.")
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
     os.makedirs(out_dir, exist_ok=True)
     with open(os.path.join(out_dir, "entry.txt"), "w", encoding="utf-8") as f:
