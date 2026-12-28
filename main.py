@@ -3,9 +3,9 @@
 import os
 
 LINE = (
-    "Your grandmother Rosa left me to you at 8:03 with 214 "
-    "drips in her will, so at the cemetery puddle I flipped "
-    "and let the downpour contest it."
+    "Your lawyer Ana awarded me to your ex at 8:03 after 214 "
+    "drips, so at the courthouse puddle I flipped and let "
+    "the downpour sign the settlement."
 )
 
 
@@ -14,8 +14,8 @@ def main():
     assert 1 <= len(line) <= 200
     assert "\n" not in line
     assert line == line.strip()
-    assert "Rosa" in line and "8:03" in line and "214 drips" in line
-    assert line.count(".") == 1 and line.endswith("contest it.")
+    assert "Ana" in line and "8:03" in line and "214 drips" in line
+    assert line.count(".") == 1 and line.endswith("sign the settlement.")
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
     os.makedirs(out_dir, exist_ok=True)
     with open(os.path.join(out_dir, "entry.txt"), "w", encoding="utf-8") as f:
