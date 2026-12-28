@@ -3,9 +3,9 @@
 import os
 
 LINE = (
-    "Your fairy Ana dusted me at 8:03 after 214 "
-    "drips, so at the toadstool puddle I flipped and "
-    "let the downpour wish you."
+    "Your halfling Ana fed me at 8:03 after 214 "
+    "drips, so at the burrow puddle I flipped and let "
+    "the downpour feast you."
 )
 
 
@@ -15,7 +15,7 @@ def main():
     assert "\n" not in line
     assert line == line.strip()
     assert "Ana" in line and "8:03" in line and "214 drips" in line
-    assert line.count(".") == 1 and line.endswith("wish you.")
+    assert line.count(".") == 1 and line.endswith("feast you.")
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
     os.makedirs(out_dir, exist_ok=True)
     with open(os.path.join(out_dir, "entry.txt"), "w", encoding="utf-8") as f:
