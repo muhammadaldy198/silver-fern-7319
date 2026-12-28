@@ -3,9 +3,9 @@
 import os
 
 LINE = (
-    "Your ppm Ana matched me at 8:03 after 214 drips, "
-    "so at the context puddle I flipped and let the "
-    "downpour predict you."
+    "Your zstd Ana framed me at 8:03 after 214 drips, "
+    "so at the sequence puddle I flipped and let the "
+    "downpour compress you."
 )
 
 
@@ -15,7 +15,7 @@ def main():
     assert "\n" not in line
     assert line == line.strip()
     assert "Ana" in line and "8:03" in line and "214 drips" in line
-    assert line.count(".") == 1 and line.endswith("predict you.")
+    assert line.count(".") == 1 and line.endswith("compress you.")
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
     os.makedirs(out_dir, exist_ok=True)
     with open(os.path.join(out_dir, "entry.txt"), "w", encoding="utf-8") as f:
