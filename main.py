@@ -3,9 +3,9 @@
 import os
 
 LINE = (
-    "Your superposition Ana doubled me at 8:03 after "
-    "214 drips, so at the slit puddle I flipped and "
-    "let the downpour collapse you."
+    "Your manyworlds Ana branched me at 8:03 after "
+    "214 drips, so at the fork puddle I flipped and "
+    "let the downpour split you."
 )
 
 
@@ -15,7 +15,7 @@ def main():
     assert "\n" not in line
     assert line == line.strip()
     assert "Ana" in line and "8:03" in line and "214 drips" in line
-    assert line.count(".") == 1 and line.endswith("collapse you.")
+    assert line.count(".") == 1 and line.endswith("split you.")
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
     os.makedirs(out_dir, exist_ok=True)
     with open(os.path.join(out_dir, "entry.txt"), "w", encoding="utf-8") as f:
