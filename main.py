@@ -3,9 +3,9 @@
 import os
 
 LINE = (
-    "Your monk Ana tonsured me at 8:03 after 214 "
-    "drips, so at the cloister puddle I flipped and "
-    "let the downpour meditate you."
+    "Your queen Ana decreed me at 8:03 after 214 "
+    "drips, so at the throne puddle I flipped and let "
+    "the downpour banish you."
 )
 
 
@@ -15,7 +15,7 @@ def main():
     assert "\n" not in line
     assert line == line.strip()
     assert "Ana" in line and "8:03" in line and "214 drips" in line
-    assert line.count(".") == 1 and line.endswith("meditate you.")
+    assert line.count(".") == 1 and line.endswith("banish you.")
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
     os.makedirs(out_dir, exist_ok=True)
     with open(os.path.join(out_dir, "entry.txt"), "w", encoding="utf-8") as f:
