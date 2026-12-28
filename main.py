@@ -3,9 +3,9 @@
 import os
 
 LINE = (
-    "Your leviathan Ana surfaced me at 8:03 after 214 "
-    "drips, so at the trench puddle I flipped and let "
-    "the downpour swallow you."
+    "Your jormungandr Ana coiled me at 8:03 after 214 "
+    "drips, so at the ocean puddle I flipped and let "
+    "the downpour encircle you."
 )
 
 
@@ -15,7 +15,7 @@ def main():
     assert "\n" not in line
     assert line == line.strip()
     assert "Ana" in line and "8:03" in line and "214 drips" in line
-    assert line.count(".") == 1 and line.endswith("swallow you.")
+    assert line.count(".") == 1 and line.endswith("encircle you.")
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
     os.makedirs(out_dir, exist_ok=True)
     with open(os.path.join(out_dir, "entry.txt"), "w", encoding="utf-8") as f:
