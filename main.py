@@ -3,9 +3,9 @@
 import os
 
 LINE = (
-    "Your plumber Ana unblocked me at 8:03 after 214 "
-    "drips, so at the bathroom puddle I flipped and let "
-    "the downpour flood you."
+    "Your roofer Ana tiled me at 8:03 after 214 drips, "
+    "so at the gutter puddle I flipped and let the "
+    "downpour leak on you."
 )
 
 
@@ -15,7 +15,7 @@ def main():
     assert "\n" not in line
     assert line == line.strip()
     assert "Ana" in line and "8:03" in line and "214 drips" in line
-    assert line.count(".") == 1 and line.endswith("flood you.")
+    assert line.count(".") == 1 and line.endswith("leak on you.")
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
     os.makedirs(out_dir, exist_ok=True)
     with open(os.path.join(out_dir, "entry.txt"), "w", encoding="utf-8") as f:
