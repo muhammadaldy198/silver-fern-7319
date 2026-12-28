@@ -3,9 +3,9 @@
 import os
 
 LINE = (
-    "Your docent Ana exhibited me at 8:03 after 214 drips, "
-    "so at the gallery puddle I flipped and let the "
-    "downpour label you."
+    "Your conservator Ana restored me at 8:03 after 214 "
+    "drips, so at the studio puddle I flipped and let the "
+    "downpour repaint you."
 )
 
 
@@ -15,7 +15,7 @@ def main():
     assert "\n" not in line
     assert line == line.strip()
     assert "Ana" in line and "8:03" in line and "214 drips" in line
-    assert line.count(".") == 1 and line.endswith("label you.")
+    assert line.count(".") == 1 and line.endswith("repaint you.")
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
     os.makedirs(out_dir, exist_ok=True)
     with open(os.path.join(out_dir, "entry.txt"), "w", encoding="utf-8") as f:
